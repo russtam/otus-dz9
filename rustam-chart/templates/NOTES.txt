@@ -1,0 +1,8 @@
+1. GET http://arch.homework/health
+
+2. POST http://arch.homework/order
+{
+  "orderDate": "2025-11-12T11:22:56+03",
+  "orderPrice": 1195.00,
+  "deliveryAddress": "Санкт-Петербург, Камышовая ул., д.4, кв.5"
+}
